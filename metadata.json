@@ -1,0 +1,6 @@
+{
+  "name": "Medicine Reminder System",
+  "description": "A full-stack medicine reminder application with authentication, MongoDB database, scheduler, and email notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
